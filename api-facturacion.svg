@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">Recorrido de una petición en la API de facturación</title>
+<desc id="d">Postman envía una factura al controlador; el servicio calcula los totales; el repositorio la guarda en MySQL y la API responde en JSON.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:19px}
+.d{animation:d 5s linear infinite}@keyframes d{0%{transform:translateX(0);opacity:0}5%,95%{opacity:1}100%{transform:translateX(936px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.d{animation:none;opacity:0}}
+</style>
+<rect width="1200" height="430" rx="18" fill="#1d1233"/>
+<path d="M132 104H1068" stroke="#8a5ce6" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+<circle class="d" cx="132" cy="104" r="8" fill="#ffc987"/>
+<g text-anchor="middle">
+<g fill="#33205a" stroke="#8a5ce6" stroke-width="2"><rect x="40" y="60" width="184" height="88" rx="12"/><rect x="274" y="60" width="184" height="88" rx="12"/><rect x="508" y="60" width="184" height="88" rx="12" fill="#8a5ce6"/><rect x="742" y="60" width="184" height="88" rx="12"/><rect x="976" y="60" width="184" height="88" rx="12"/></g>
+<g font-size="21" font-weight="700" fill="#fff"><text x="132" y="99">Postman</text><text x="366" y="99">Controlador</text><text x="600" y="99">Servicio</text><text x="834" y="99">Repositorio</text><text x="1068" y="99">MySQL</text></g>
+<g font-size="16" fill="#ddd0fa"><text x="132" y="125">envía la petición</text><text x="366" y="125">recibe y responde</text><text x="600" y="125" fill="#fff">calcula totales</text><text x="834" y="125">consulta y guarda</text><text x="1068" y="125">persiste los datos</text></g>
+</g>
+<g><rect x="40" y="186" width="540" height="206" rx="12" fill="#120a22"/><rect x="620" y="186" width="540" height="206" rx="12" fill="#120a22"/>
+<g class="m" fill="#d9ccf7">
+<text x="64" y="222" fill="#ffc987">POST /api/v1/facturas</text>
+<text x="64" y="256">{</text><text x="88" y="284">"numeroFactura": "F-001",</text><text x="88" y="312">"detalleFacturas": [</text><text x="112" y="340">{ "idProducto": 1, "cantidad": 2 }</text><text x="88" y="368">] }</text>
+<text x="644" y="222" fill="#8ee6b0">200 OK</text>
+<text x="644" y="256">{</text><text x="668" y="284">"numeroFactura": "F-001",</text><text x="668" y="312">"subtotal": 200.00,</text><text x="668" y="340">"total": 230.00,</text><text x="668" y="368">"detalleFacturas": [ … ] }</text>
+</g></g></svg>

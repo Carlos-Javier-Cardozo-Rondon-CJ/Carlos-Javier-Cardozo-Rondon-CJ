@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+<title id="t">Carlos Javier Cardozo Rondón, desarrollador full stack jr.</title>
+<desc id="d">Portada con tres capas isométricas que representan interfaz, API y datos.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a0f2e"/><stop offset="1" stop-color="#3a2163"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#9a6bff" stop-opacity=".5"/><stop offset="1" stop-color="#9a6bff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1200" height="380" rx="18"/></clipPath>
+<path id="top" d="M0-62 150 0 0 62-150 0Z"/>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+.l1{animation:f 6s ease-in-out infinite}.l2{animation:f 6s ease-in-out -.7s infinite}.l3{animation:f 6s ease-in-out -1.4s infinite}
+@keyframes f{0%,100%{transform:translateY(-5px)}50%{transform:translateY(5px)}}
+.r{opacity:0;animation:r 12s infinite}.r2{animation-delay:4s}.r3{animation-delay:8s}
+@keyframes r{0%{opacity:0;transform:translateY(8px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}
+.p{animation:p 3s ease-in-out infinite}
+@keyframes p{0%{transform:translateY(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateY(170px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}.p{opacity:0}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="380" fill="url(#bg)"/>
+<ellipse cx="915" cy="190" rx="330" ry="250" fill="url(#glow)"/>
+<text x="64" y="112" font-size="22" fill="#c9b6f2">Hola, soy</text>
+<text x="62" y="168" font-size="50" font-weight="700" fill="#fff">Carlos Javier Cardozo</text>
+<text x="64" y="214" font-size="27" font-weight="600" fill="#ffc987">Desarrollador full stack jr. con enfoque en Java</text>
+<g class="m" font-size="20" fill="#d9ccf7">
+<text class="r r1" x="64" y="268">&gt; APIs REST con Spring Boot y Quarkus</text>
+<text class="r r2" x="64" y="268">&gt; Datos en MySQL, PostgreSQL y MongoDB</text>
+<text class="r r3" x="64" y="268">&gt; Interfaces web y diseño UX/UI</text>
+</g>
+<text x="64" y="322" font-size="17" fill="#b5a3dc">Cuernavaca, México · Remoto · Medio tiempo u horario flexible</text>
+<g transform="translate(905 0)">
+<g class="l3" ><g transform="translate(0 275)"><path d="M-150 0 0 62V84L-150 22Z" fill="#2b5c8f"/><path d="M150 0 0 62V84L150 22Z" fill="#1f4670"/><use href="#top" fill="#4c97d8"/>
+<g fill="none" stroke="#d5ecff" stroke-width="2.5"><ellipse cx="-50" cy="0" rx="26" ry="11"/><ellipse cx="0" cy="22" rx="26" ry="11"/><ellipse cx="0" cy="-22" rx="26" ry="11"/><ellipse cx="50" cy="0" rx="26" ry="11"/></g></g></g>
+<g class="l2"><g transform="translate(0 185)"><path d="M-150 0 0 62V84L-150 22Z" fill="#5a35a3"/><path d="M150 0 0 62V84L150 22Z" fill="#44267f"/><use href="#top" fill="#8a5ce6"/>
+<g stroke="#eadfff" stroke-width="2.5" fill="none"><path d="M-70 0 0-29 70 0 0 29Z"/><path d="M-70 0H70M0-29V29"/></g><g fill="#fff"><circle cx="-70" r="5"/><circle cx="70" r="5"/><circle cy="-29" r="5"/><circle cy="29" r="5"/><circle r="6"/></g></g></g>
+<g class="l1"><g transform="translate(0 95)"><path d="M-150 0 0 62V84L-150 22Z" fill="#c4803b"/><path d="M150 0 0 62V84L150 22Z" fill="#a0632a"/><use href="#top" fill="#ffc987"/>
+<g fill="#7d4a1c"><path d="M-105 0-22-34 0-25-83 9Z" opacity=".85"/><path d="M-66 16-2-10 28 2-36 28Z" opacity=".5"/><path d="M12-17 34-26 84-5 62 4Z" opacity=".5"/><path d="M-20 36 50 8 72 17 2 45Z" opacity=".35"/></g></g></g>
+<circle class="p" cy="105" r="6" fill="#fff"/>
+<g font-size="17" fill="#fff" font-weight="600"><text x="172" y="112">Interfaz</text><text x="172" y="202">API</text><text x="172" y="292">Datos</text></g>
+</g></g></svg>
