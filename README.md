@@ -1,100 +1,89 @@
-<h1 align="center">
-✨ Hola, soy Carlos Javier ✨
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Ingeniero+en+formación;Backend+y+Frontend+Developer;Artista+3D+y+Diseñador+Digital;Apasionado+por+la+IA+y+la+Creatividad;Construyendo+ideas+que+unen+arte+y+tecnología" alt="Typing SVG" />
+  <img src="./assets/portada.svg" width="100%" alt="Carlos Javier Cardozo Rondón, desarrollador full stack jr. con enfoque en Java. Remoto, medio tiempo u horario flexible.">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-blueviolet?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Focus-Fullstack%20%26%20Creative%20Dev-00C2FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Mindset-Build%20%7C%20Learn%20%7C%20Create-success?style=for-the-badge"/>
+  <a href="https://www.linkedin.com/in/carlos-javier-cardozo-rond%C3%B3n-9207b4262"><img src="https://img.shields.io/badge/LinkedIn-Escr%C3%ADbeme-8A5CE6?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="#proyectos"><img src="https://img.shields.io/badge/Ver-Proyectos-4C97D8?style=for-the-badge" alt="Ver proyectos"></a>
+  <a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Mis-certificaciones"><img src="https://img.shields.io/badge/Ver-Certificados-C4803B?style=for-the-badge" alt="Ver certificados"></a>
 </p>
+
+## Sobre mí
+
+Estudio **Ingeniería en Informática** en la **UVM Campus Cuernavaca** y me especializo en **backend con Java**. Construyo APIs REST que reciben datos, aplican reglas de negocio y los guardan en una base de datos.
+
+También vengo del dibujo y del diseño de interfaces. Por eso me importa tanto que el código esté ordenado como que la persona que usa la pantalla la entienda a la primera.
+
+> 💼 **Busco mi primera oportunidad como desarrollador full stack o backend jr.**
+> Remoto en México, de medio tiempo o con horario flexible.
+
+## Proyectos
+
+### 🧾 API de facturación
+
+<a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Api-Restfull-Project"><img src="./assets/api-facturacion.svg" width="100%" alt="Recorrido de una petición: Postman, controlador, servicio, repositorio y MySQL, con un ejemplo de solicitud y respuesta en JSON."></a>
+
+Administra productos y facturas. El cliente envía solo el producto y la cantidad; **la API consulta el precio y calcula subtotal, impuesto y total**. Los montos no dependen de lo que envíe el cliente.
+
+- **Código en capas:** controladores, servicios, repositorios y DTO, cada uno con una sola responsabilidad.
+- **Datos consistentes:** cada factura se guarda con su detalle en una misma transacción.
+- **Lista para probar:** incluye el script de la base de datos y las colecciones de Postman.
+
+`Java 25` `Spring Boot 4` `JPA` `MySQL` `Postman` · [**Ver código →**](https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Api-Restfull-Project)
+
+### 👥 API de clientes
+
+Servicio REST para registrar, consultar y eliminar clientes, preparado para ejecutarse en contenedores. Me sirvió para comparar cómo se resuelve un mismo problema en **Quarkus** y en Spring Boot.
+
+`Java 25` `Quarkus` `Hibernate Panache` `MySQL` `Docker` · [**Ver código →**](https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Quarkus-Project)
+
+### 🎨 Diseño e interfaces
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://carlos-javier-cardozo-rondon-cj.github.io/Wizzart/"><img src="./assets/wizzart.gif" width="100%" alt="Recorrido por el sitio Wizzart: portada, cuadros del mes y galería."></a>
+      <h4>Wizzart</h4>
+      <p>Sitio de arte visual con galería por pestañas, menú móvil y formulario de contacto.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><a href="https://carlos-javier-cardozo-rondon-cj.github.io/Wizzart/"><b>Ver sitio →</b></a> · <a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Wizzart">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Proyecto-de-UX-UI"><img src="./assets/legacy-shop.jpg" width="100%" alt="Cinco pantallas de Legacy Shop: acceso, catálogo, producto, carrito y compra confirmada."></a>
+      <h4>Legacy Shop</h4>
+      <p>Prototipo de una app de ropa que cubre toda la compra: registro, catálogo, carrito, pago y confirmación.</p>
+      <p><code>Adobe XD</code> <code>UX/UI</code></p>
+      <p><a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Proyecto-de-UX-UI"><b>Ver diseño →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<sub>Desarrollé estos proyectos como parte de mi formación.</sub>
+
+
+## Tecnologías
+
+| | Aplicadas en mis proyectos | En formación |
+| :-- | :-- | :-- |
+| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,maven" height="36" alt="Java, Spring Boot y Maven"> <br> Java, Spring Boot, Quarkus, Maven | <img src="https://skillicons.dev/icons?i=python,cpp" height="36" alt="Python y C++"> <br> Python, C++ |
+| **Datos** | <img src="https://skillicons.dev/icons?i=mysql" height="36" alt="MySQL"> <br> MySQL, JPA | <img src="https://skillicons.dev/icons?i=postgres,mongodb" height="36" alt="PostgreSQL y MongoDB"> <br> PostgreSQL, MongoDB |
+| **Frontend y diseño** | <img src="https://skillicons.dev/icons?i=html,css,js,xd" height="36" alt="HTML, CSS, JavaScript y Adobe XD"> <br> HTML, CSS, JavaScript, Adobe XD | <img src="https://skillicons.dev/icons?i=blender" height="36" alt="Blender"> <br> Blender |
+| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,postman" height="36" alt="Git, GitHub y Postman"> <br> Git, GitHub, Postman | <img src="https://skillicons.dev/icons?i=docker" height="36" alt="Docker"> <br> Docker, herramientas de IA |
+
+## Formación
+
+- 🎓 **Ingeniería en Informática**, Universidad del Valle de México. En curso.
+- ☕ **Java y APIs:** programación orientada a objetos, Spring Boot, JDBC y Servlets, y tres cursos de Quarkus.
+- 🗄️ **Bases de datos:** SQL con PostgreSQL y MongoDB.
+- 🌐 **Redes:** *CCNA: Introducción a las redes*, Cisco Networking Academy.
+- ✏️ **Diseño:** fundamentos de UX/UI e ilustración.
+
+[**Consulta todos mis certificados →**](https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Mis-certificaciones)
 
 ---
 
-## 🌌 Sobre mí
-
-<img align="right" src="https://avatars.githubusercontent.com/u/204794915?v=4" width="250" style="border-radius:18px; box-shadow: 0 10px 30px rgba(0,0,0,.3);"/>
-
-Soy **Carlos Javier Cardozo Rondón**, estudiante de **Ingeniería en Informática** en la **UVM Campus Cuernavaca**.  
-Me muevo entre dos hilos de pensamiento que me definen: la **ingeniería de software** y el **arte digital**, buscando siempre el punto donde ambos se fusionan para crear experiencias **funcionales, estéticas y memorables**.
-
-### 🧠 Perfil profesional
-- 🎓 **Formación:** Ingeniería en Informática  
-- 🎯 **Objetivo:** especializarme en desarrollo de software y sistemas backend robustos  
-- 🚀 **Mentalidad:** aprendizaje continuo y mejora constante  
-- 🔍 **Intereses clave:**  
-  - Inteligencia Artificial  
-  - Backend Systems  
-  - Desarrollo Fullstack  
-  - Arte 3D y Diseño UX/UI  
-
----
-
-## 🚀 Tecnologías y Herramientas
+<h3 align="center">¿Tu equipo necesita a alguien que cuide los datos y también la experiencia?</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,javascript,spring,git,github,mysql,mongodb,postgres,blender,vscode&theme=light" />
+  <a href="https://www.linkedin.com/in/carlos-javier-cardozo-rond%C3%B3n-9207b4262"><b>Hablemos por LinkedIn →</b></a>
 </p>
-
-<p align="center">
-Lenguajes • Frameworks • Bases de Datos • Control de Versiones • Arte Digital
-</p>
-
----
-
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Carlos-Javier-Cardozo-Rondon-CJ&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Carlos-Javier-Cardozo-Rondon-CJ&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Carlos-Javier-Cardozo-Rondon-CJ&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Carlos-Javier-Cardozo-Rondon-CJ&theme=tokyonight&utcOffset=8" />
-</p>
-
----
-
-## 🎨 Arte + Tecnología
-
-<p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3k4eDAxcGl6MjgwMmhwanJsY24weHJlMmV5OXp0NW15ZXpweXloYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/du3J3cXyzhj75IOgvA/giphy.gif" width="80%">
-</p>
- 
-Utilizo la programación como medio para materializar ideas visuales, conceptuales y funcionales.
-
-Desde:
-- 🧊 **Modelado y renderizado 3D en Blender**
-- 🧩 **Interfaces interactivas**
-- 🖥️ **Sistemas backend bien estructurados**
-
----
-
-## 🌟 Proyectos Destacados
-
-- 🔹 **CRUD Backend con Spring Boot y Quarkus**  
-  Arquitectura limpia, manejo de entidades, controladores REST y persistencia de datos.
-
-- 🔹 **API Testing con Postman**  
-  Colecciones estructuradas, exportables y listas para colaboración y pruebas automatizadas.
-
-- 🔹 **Documentación Técnica Profesional**  
-  Documentación de mis certificaciones academicas mas recientes.
-
----
-
-<p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG13amIyOGIxd2x1eTVwODgyYzBwdW1yZnViNGxqMXpvdThsbWJmYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif" width="60%">
-</p>
-
-<h3 align="center">
-🚀 Siempre buscando aprender y crear algo nuevo
-</h3>
