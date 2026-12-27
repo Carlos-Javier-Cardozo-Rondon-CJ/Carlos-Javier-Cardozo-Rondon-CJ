@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/portada.svg" width="100%" alt="Carlos Javier Cardozo Rondón, desarrollador full stack jr. con enfoque en Java. Remoto, medio tiempo u horario flexible.">
+  <img src="./portada.svg" width="100%" alt="Carlos Javier Cardozo Rondón, desarrollador full stack jr. con enfoque en Java. Remoto, medio tiempo u horario flexible.">
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@ También vengo del dibujo y del diseño de interfaces. Por eso me importa tanto 
 
 ### 🧾 API de facturación
 
-<a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Api-Restfull-Project"><img src="./assets/api-facturacion.svg" width="100%" alt="Recorrido de una petición: Postman, controlador, servicio, repositorio y MySQL, con un ejemplo de solicitud y respuesta en JSON."></a>
+<a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Api-Restfull-Project"><img src="./api-facturacion.svg" width="100%" alt="Recorrido de una petición: Postman, controlador, servicio, repositorio y MySQL, con un ejemplo de solicitud y respuesta en JSON."></a>
 
 Administra productos y facturas. El cliente envía solo el producto y la cantidad; **la API consulta el precio y calcula subtotal, impuesto y total**. Los montos no dependen de lo que envíe el cliente.
 
@@ -42,14 +42,14 @@ Servicio REST para registrar, consultar y eliminar clientes, preparado para ejec
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://carlos-javier-cardozo-rondon-cj.github.io/Wizzart/"><img src="./assets/wizzart.gif" width="100%" alt="Recorrido por el sitio Wizzart: portada, cuadros del mes y galería."></a>
+      <a href="https://carlos-javier-cardozo-rondon-cj.github.io/Wizzart/"><img src="./wizzart.gif" width="100%" alt="Recorrido por el sitio Wizzart: portada, cuadros del mes y galería."></a>
       <h4>Wizzart</h4>
       <p>Sitio de arte visual con galería por pestañas, menú móvil y formulario de contacto.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
       <p><a href="https://carlos-javier-cardozo-rondon-cj.github.io/Wizzart/"><b>Ver sitio →</b></a> · <a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Wizzart">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Proyecto-de-UX-UI"><img src="./assets/legacy-shop.jpg" width="100%" alt="Cinco pantallas de Legacy Shop: acceso, catálogo, producto, carrito y compra confirmada."></a>
+      <a href="https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Proyecto-de-UX-UI"><img src="./legacy-shop.jpg" width="100%" alt="Cinco pantallas de Legacy Shop: acceso, catálogo, producto, carrito y compra confirmada."></a>
       <h4>Legacy Shop</h4>
       <p>Prototipo de una app de ropa que cubre toda la compra: registro, catálogo, carrito, pago y confirmación.</p>
       <p><code>Adobe XD</code> <code>UX/UI</code></p>
