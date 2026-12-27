@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./portada.svg" width="100%" alt="Carlos Javier Cardozo Rondón, desarrollador full stack jr. con enfoque en Java. Remoto, medio tiempo u horario flexible.">
+  <img src="./portada.svg" width="100%" alt="Carlos Javier Cardozo Rondón, desarrollador de software y estudiante de Ingeniería en Informática. Trabajo remoto, inglés B1+.">
 </p>
 
 <p align="center">
@@ -10,11 +10,11 @@
 
 ## Sobre mí
 
-Estudio **Ingeniería en Informática** en la **UVM Campus Cuernavaca** y me especializo en **backend con Java**. Construyo APIs REST que reciben datos, aplican reglas de negocio y los guardan en una base de datos.
+Estudio **Ingeniería en Informática** en la **UVM Campus Cuernavaca** y desarrollo software de principio a fin: **interfaces web, servicios API y bases de datos**. Me interesa entender cómo viaja la información, desde que alguien la captura en una pantalla hasta que queda guardada y lista para consultarse.
 
 También vengo del dibujo y del diseño de interfaces. Por eso me importa tanto que el código esté ordenado como que la persona que usa la pantalla la entienda a la primera.
 
-> 💼 **Busco mi primera oportunidad como desarrollador full stack o backend jr.**
+> 💼 **Busco mi primera oportunidad en desarrollo de software, datos o soporte técnico.**
 > Remoto en México, de medio tiempo o con horario flexible.
 
 ## Proyectos
@@ -77,6 +77,7 @@ Servicio REST para registrar, consultar y eliminar clientes, preparado para ejec
 - 🗄️ **Bases de datos:** SQL con PostgreSQL y MongoDB.
 - 🌐 **Redes:** *CCNA: Introducción a las redes*, Cisco Networking Academy.
 - ✏️ **Diseño:** fundamentos de UX/UI e ilustración.
+- 🗣️ **Idiomas:** español nativo e inglés B1+ (examen ELeT, junio de 2026).
 
 [**Consulta todos mis certificados →**](https://github.com/Carlos-Javier-Cardozo-Rondon-CJ/Mis-certificaciones)
 
